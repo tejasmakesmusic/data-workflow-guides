@@ -2,6 +2,8 @@
 
 A company sells online courses to 121 business customers. Last year's customers are spending 13% more this year, which sounds like growth. Take away one customer and the rest are spending a third less.
 
+![Customers as squares, with and without the biggest one](../../docs/retention.png)
+
 | | Everyone | Without the biggest |
 |---|---|---|
 | **Expansion:** everything bought ÷ first orders | 3.6× | 2.7× |

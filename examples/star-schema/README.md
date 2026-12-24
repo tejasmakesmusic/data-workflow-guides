@@ -2,6 +2,8 @@
 
 A bike hire shop has a year of data: 120 bikes, 4 shops and about 21,000 hires. Three simple questions each have an easy wrong answer.
 
+![The three questions, each with its wrong and right answer](../../docs/star-schema.png)
+
 | Question | Easy answer | Real answer | What went wrong |
 |---|---|---|---|
 | How busy are the bikes? | 42% | **19%** | Days when nobody hired a bike were never written down, so they were left out |
