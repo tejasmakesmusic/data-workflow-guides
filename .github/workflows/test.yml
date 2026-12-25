@@ -19,3 +19,4 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m pytest examples/star-schema
       - run: python -m pytest examples/retention
+      - run: python -m pytest examples/india-payments
