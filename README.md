@@ -24,6 +24,12 @@ Last year's customers are spending 113% of what they did. Take away one of them 
 
 [See the four measures in SQL](examples/retention)
 
+### A public file with twelve months missing
+
+Six years of India's UPI, bank transfer, toll and ATM figures. The file looks complete, but twelve months are missing from the middle. Five SQL checks find the gaps and compare the days with the official totals.
+
+[See the checks and SQL](examples/india-payments) or [open the dashboard](https://t3jas.com/tools/india-payments/)
+
 ### Run them yourself
 
 You need Python 3.10 or newer. There's no database to set up.
@@ -34,12 +40,13 @@ cd data-workflow-guides
 pip install -r requirements.txt
 python examples/star-schema/run.py
 python examples/retention/run.py
+python examples/india-payments/run.py
 ```
 
 <details>
 <summary>What you'll see</summary>
 
-![The output of both examples: eight checks passing, then each number worked out the wrong way and the right way](docs/output.png)
+![The output of the first two examples: eight checks passing, then each number worked out the wrong way and the right way](docs/output.png)
 
 </details>
 
@@ -127,7 +134,7 @@ Start small · The problem · What you need · Steps, with a diagram · The rule
 
 **Can I use my own data?** Get it working on invented data first. Then run it on your own computer, if you're allowed to use that data that way.
 
-**Have you built all twenty?** The two examples above are finished and tested here, and [a matching engine](https://www.kaggle.com/code/tejaswasharma/matching-invoices-when-numbers-don-t-match) is on Kaggle. The others are designs with a prompt. AI output varies, so check what it gives you.
+**Have you built all twenty?** The three examples above are finished and tested here, and [a matching engine](https://www.kaggle.com/code/tejaswasharma/matching-invoices-when-numbers-don-t-match) is on Kaggle. The others are designs with a prompt. AI output varies, so check what it gives you.
 
 **Is this accounting advice?** No. The finance guides explain a method. Ask an accountant how to treat your own figures.
 
